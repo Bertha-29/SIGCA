@@ -2,6 +2,19 @@
 
 Sistema de Gestión de Crianza de Alpacas. Aplicación de escritorio para llevar el registro de un fondo alpaquero: animales, empadre, parición, sanidad, esquila, economía, alertas y reportes.
 
+## Datos
+IESTP Santa Lucía
+
+Carrera profesional: Arquitecturas de plataformas y servicios de tecnologías de información.
+
+Asignatura: Análisis y diseño de sistemas.
+
+Nombre del proyecto: SIGCA- Sistema de Gestion y Control de Alpacas
+
+Autor: Hermilda Bertha Yareta Mamani
+
+Semestre: IV semestre
+
 ## Tecnologías
 
 - C# / Windows Forms, .NET 10 (`net10.0-windows`)
