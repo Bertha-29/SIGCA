@@ -19,6 +19,7 @@ Semestre: IV semestre
 
 - C# / Windows Forms, .NET 10 (`net10.0-windows`)
 - MariaDB / MySQL (XAMPP)
+- HeidSQL
 - MySqlConnector 3.0.0
 - BCrypt.Net-Next 4.0.3 (hash de contraseñas)
 
