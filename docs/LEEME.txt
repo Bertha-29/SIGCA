@@ -1,0 +1,32 @@
+SIGCA - Proyecto para Visual Studio 
+========================================
+
+REQUISITOS
+- Windows con Visual Studio 2026 (versión 18) o superior, con la carga de trabajo "Desarrollo de escritorio con .NET".
+  El proyecto usa .NET 10 (net10.0-windows) y MySqlConnector 3.0.0.
+- MariaDB/MySQL iniciado en XAMPP (Apache NO es necesario).
+- Base de datos existente llamada sigca (sigca.sql).
+
+TABLAS EN ESTA VERSIÓN 
+- Menú lateral: Alertas (con contador de pendientes), Ventas Alpacas y Ventas Fibra.
+- Ventas Alpacas (tabla ventas_alpacas) y Ventas Fibra (tabla ventas_fibra): lista con filtros, Nueva Venta, Editar, Eliminar e Imprimir.
+  La venta se guarda junto con su movimiento económico en una sola transacción; al vender una alpaca pasa a Vendida.
+  También se pueden registrar desde Economía.
+- Alertas: se generan y guardan solas (recordatorios, parto estimado = servicio + 345 días, control posparto), sin duplicarse.
+  Se pueden registrar (alerta manual o recordatorio), ver, filtrar y cambiar su estado (Atendida o Descartada).
+- Inicio: información general del fondo (con botón para registrarla o editarla), 8 estadísticas calculadas desde la base de datos
+  (se actualizan cada 30 s y al volver a Inicio) y las alertas y recordatorios pendientes.
+- Parición: Cría y Padre son obligatorios porque en tu base de datos son NOT NULL.
+- alertas: alertas guardadas en la base de datos (recordatorios, gestación, posparto y manuales).
+- informacion_fondo: nombre del fondo, campo, comunidad, distrito y nombre del dueño.
+
+PASOS
+1. Extrae el ZIP, abre SIGCA.csproj y espera a que se restauren los paquetes NuGet.
+2. Revisa ConexionBD.cs (por defecto localhost:3306, usuario root, sin contraseña).
+3. Ejecuta (F5) e inicia sesión con un usuario de la tabla usuarios.
+
+
+
+
+
+
